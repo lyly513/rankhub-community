@@ -1,0 +1,72 @@
+name: 内容纠错
+description: 发现榜单、卡片简介、年份或事实有误时用这个
+title: "[纠错] "
+labels: ["data-correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢帮你纠错。请**只填写出问题的那一条**，不要粘贴或上传整份数据文件、表格或数据库内容。
+        有可靠来源的纠错会被优先处理。
+
+  - type: input
+    id: subject
+    attributes:
+      label: 哪一条内容
+      description: 榜单名 / 卡片名称与收录编号
+      placeholder: 例如：NO.176 苹果，或某榜单第 3 名
+    validations:
+      required: true
+
+  - type: dropdown
+    id: field
+    attributes:
+      label: 错在哪个字段
+      options:
+        - 简介文案
+        - 年份 / 日期
+        - 数字 / 排名
+        - 人物身份 / 职务
+        - 名称 / 别名
+        - 其他
+    validations:
+      required: true
+
+  - type: textarea
+    id: current
+    attributes:
+      label: 现在的错误内容
+      description: 只贴出问题的那一小段
+    validations:
+      required: true
+
+  - type: textarea
+    id: corrected
+    attributes:
+      label: 正确信息应该是
+      description: 请写出正确内容
+    validations:
+      required: true
+
+  - type: input
+    id: source
+    attributes:
+      label: 来源链接（重要）
+      description: 官方站点、权威媒体或最新百科等可核实来源
+      placeholder: https://...
+    validations:
+      required: true
+
+  - type: textarea
+    id: note
+    attributes:
+      label: 补充说明
+      description: 其他有助于核实的信息
+    validations:
+      required: false
+
+  - type: markdown
+    attributes:
+      value: |
+        **我们如何处理**：团队会先用你提供的来源联网核实，再决定是否修改。
+        「现任 / 至今」这类会过时的表述一律按当前权威信息核对；查不到可靠来源的纠错暂不采纳。

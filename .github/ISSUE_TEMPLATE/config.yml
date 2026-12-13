@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 功能想法与讨论
+    url: https://github.com/lyly513/rankhub-community/discussions
+    about: 聊玩法、提点子、投票，用 Discussions 更合适。
+  - name: 隐私与数据安全
+    url: https://github.com/lyly513/rankhub-community/blob/main/CONTENT-POLICY.md
+    about: 关于数据与内容的使用边界，请先阅读内容使用政策。
