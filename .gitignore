@@ -1,0 +1,8 @@
+# 本地 Agent 记忆与临时文件（不入公开仓）
+/.workbuddy/
+/.analysis/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+*.swp
